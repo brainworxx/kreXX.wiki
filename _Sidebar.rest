@@ -7,7 +7,7 @@
   - Configuration levels
   - `All settings <All-settings>`_
   - Configure frontend editing
-  - `Ajax and CLI detection <Ajax-and-CLI-detection>`_
+  - `Ajax, CLI and logging <Ajax,-CLI-and-logging>`_
   - `Setting up a local opening function <Setting-up-a-local-opening-function>`_
 
 * Fatal error handler
