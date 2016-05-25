@@ -49,5 +49,5 @@ The fatal error handler works only in PHP 5, because fatal errors got removed in
         callUndefinedFunction();
         \Krexx::unregisterFatal();
 
-.. figure::https://cloud.githubusercontent.com/assets/11192910/15540424/945b385a-2287-11e6-835d-0148456e0a67.png
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/15540424/945b385a-2287-11e6-835d-0148456e0a67.png
    :alt: Fatal error handler with backtrace
