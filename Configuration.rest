@@ -1,0 +1,25 @@
+You do not have to configure kreXX. It works very well out of the box. There are two ways to configure kreXX:
+
+0) (Factory settings)
+1) Configuration file settings
+2) Local cookie settings
+
+| **Factory settings**
+| The factory settings are hardcoded default settings, in case there is no configuration available.
+
+|
+
+| **Configuration file settings**
+| The configuration file is (normally) located in the same directory like the Krexx.php file. We have provided a example file :literal:`Krexx.ini.example` with additional documentation. Just rename it to :literal:`Krexx.ini`.
+
+|
+
+| **Local cookie settings**
+| Local cookie settings can be changed in the kreXX output window. Not all settings can be edited in the frontend, but that can be changed as well.
+| Please note that local cookie settings affect only your current browser.
+
+|
+
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/15544400/cb1e77ec-2298-11e6-8185-c675cbee72c4.png
+
+
