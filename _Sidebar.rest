@@ -10,3 +10,4 @@
   - `Ajax and CLI detection <Ajax-and-CLI-detection>`_
   - `Setting up a local opening function <Setting-up-a-local-opening-function>`_
 
+* Fatal error handler
