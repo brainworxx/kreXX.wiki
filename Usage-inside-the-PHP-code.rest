@@ -17,7 +17,7 @@ kreXX will be called from within the PHP source code.
 
 .. code-block:: php
 
-	\Krexx::timerMoment('Find all rows');
+        \Krexx::timerMoment('Find all rows');
         $notixxes = $this->notixxRepository->findAll();
         \Krexx::timerMoment('Assign rows to the view');
         $this->view->assign('notixxes', $notixxes);
@@ -32,7 +32,20 @@ kreXX will be called from within the PHP source code.
 
 .. code-block:: php
 
-	\Krexx::backtrace();
+        \Krexx::backtrace();
 
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/15535140/58bb09e4-226c-11e6-9ecf-fdd09c1fde50.png
   :alt: Example for an analysed backtrace
+
+|
+
+**Fatal error handler**
+
+The fatal error handler works only in PHP 5, because fatal errors got removed in PHP7
+
+.. code-block:: php
+
+        \Krexx::registerFatal();
+        callUndefinedFunction();
+        \Krexx::unregisterFatal();
+
