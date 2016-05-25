@@ -7,5 +7,5 @@
   - `Ajax and CLI detection <Ajax-and-CLI-detection>`_
   - `Setting up a local opening function <Setting-up-a-local-opening-function>`_
   - Configuration levels
-  - `All settings <All-settings>`
+  - `All settings <All-settings>`_
   - Configure frontend editing
