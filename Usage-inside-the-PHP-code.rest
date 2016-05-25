@@ -1,10 +1,24 @@
 kreXX will be called from within the PHP source code.
 
-Main analytic function
-^^^^^^^^^^^^^^^^^^^^^^
+**Main analytic function**
+
 
 .. code-block:: php
 
 	krexx($myObject);
 	// or as an alias:
 	\kreXX::open($myObject)
+
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/15508377/7cc49e1a-21cf-11e6-8a9d-e64f3ec84604.png
+  :alt: Analysis of an extbase query result
+
+|
+
+**Benchmarking**
+
+.. code-block:: php
+
+	// start the benchmark test and define a "moment" during the test
+	\kreXX::timerMoment('meaningful string, like started db query 123');
+	// display the result
+	\kreXX::timerEnd();
