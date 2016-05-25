@@ -1,22 +1,18 @@
 kreXX can produce a lot of output. And when you are on the 5'th level of the 7'th object, things will get confusing and hard to read. To minimize confusion, the kreXX output offers two little helpers:
 
+|
 
---------------------
-Hide-Everything-Else
---------------------
+**Hide-Everything-Else**
 
 Modern frameworks tend to have complicated objects. Analysing them with krexx will then produce a lot of output. And the values you are looking for might be buried in there somewhere.
 
 The Hide-Everything-Else function does exactly this: It hides all the other values, to make the output more comprehensible. A click on the arrow symbol will hide all other values, except the value itself and it's child-values. Another click on will reset everything.
-|
-|
 
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/15540650/db72a84e-2288-11e6-9331-93251b6a2a08.png
-	:alt: Incomprehensible output with a lot of data
+  :alt: Incomprehensible output with a lot of data
 
-	Incomprehensible output with a lot of data. A simple click on the arrow symbol hides the rest of the output
+Incomprehensible output with a lot of data. A simple click on the arrow symbol hides the rest of the output
 
-|
 |
 
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/15540653/dfbb151c-2288-11e6-935a-6669faa10ac3.png
@@ -24,9 +20,10 @@ The Hide-Everything-Else function does exactly this: It hides all the other valu
 
 	Better readable output, because unnecessary data is now hidden.
 
--------------------------
-Automatic code generation
--------------------------
+|
+
+**Automatic code generation**
+
 
 Displaying only the values you want to know about is one thing. Reaching them via php code is something else entirely. We have included an automatic code generation, which generates php-code to reach these values.
 
