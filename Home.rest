@@ -16,3 +16,4 @@ While the original Krumo is a lightweight debugtool, we've added additional func
 
 kreXX will then analyse the object and display the analysis result. In case the variable is not an object, it's content will be displayed.
 
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/15531987/a82cd4c6-225d-11e6-8aef-b9bad02c27c4.png
