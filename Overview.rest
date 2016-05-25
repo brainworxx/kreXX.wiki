@@ -1,7 +1,3 @@
---------
-Overview
---------
-
 kreXX is a php debug tool, which displays debug information about objects and variables in it's own draggable debug output.
 
 |It is actually a fork of Krumo which can be found here:
