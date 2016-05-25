@@ -17,8 +17,8 @@ You can use composer to install kreXX:
 | https://packagist.org/packages/brainworxx/krexx
 |
 
-**Typo3 extension**
+**TYPO3 extension**
 
-| We provide a Typo3 extension with several backend menus:
+| We provide a TYPO3 extension with several backend menus:
 | https://typo3.org/extensions/repository/view/includekrexx
-| https://github.com/brainworxx/kreXX-Typo3-Extension
+| https://github.com/brainworxx/kreXX-TYPO3-Extension
