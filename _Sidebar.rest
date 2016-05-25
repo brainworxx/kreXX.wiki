@@ -2,10 +2,11 @@
 * `Installation <Installation>`_
 * `Usage inside the PHP code <Usage-inside-the-PHP-code>`_
 * `Little helpers <Little-helpers>`_
-* Configuration
+* `Configuration <Configuration>`_
 
-  - `Ajax and CLI detection <Ajax-and-CLI-detection>`_
-  - `Setting up a local opening function <Setting-up-a-local-opening-function>`_
   - Configuration levels
   - `All settings <All-settings>`_
   - Configure frontend editing
+  - `Ajax and CLI detection <Ajax-and-CLI-detection>`_
+  - `Setting up a local opening function <Setting-up-a-local-opening-function>`_
+
