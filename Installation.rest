@@ -1,0 +1,24 @@
+**Manual installation**
+
+(1) Upload the entire kreXX directory to your webserver. Put it where you are able to include it to your project.
+(2) Include the file kreXX.php as early as possible in your project. Normally, this is the index.php.
+
+|
+
+**Using composer**
+
+You can use composer to install kreXX:
+
+.. code-block::
+
+  composer require brainworxx/krexx
+
+| Composer page:
+| https://packagist.org/packages/brainworxx/krexx
+|
+
+**Typo3 extension**
+
+| We provide a Typo3 extension with several backend menus:
+| https://typo3.org/extensions/repository/view/includekrexx
+| https://github.com/brainworxx/kreXX-Typo3-Extension
