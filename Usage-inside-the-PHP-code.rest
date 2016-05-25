@@ -1,0 +1,10 @@
+kreXX will be called from within the PHP source code.
+
+Main analytic function
+^^^^^^^^^^^^^^^^^^^^^^
+
+.. code-block:: php
+
+	krexx($myObject);
+	// or as an alias:
+	\kreXX::open($myObject)
