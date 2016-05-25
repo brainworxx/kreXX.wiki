@@ -2,12 +2,11 @@ kreXX will be called from within the PHP source code.
 
 **Main analytic function**
 
-
 .. code-block:: php
 
-	krexx($myObject);
-	// or as an alias:
-	\Krexx::open($myObject)
+  krexx($myObject);
+  // or as an alias:
+  \Krexx::open($myObject)
 
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/15508377/7cc49e1a-21cf-11e6-8a9d-e64f3ec84604.png
   :alt: Analysis of an extbase query result
@@ -26,3 +25,14 @@ kreXX will be called from within the PHP source code.
 
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/15534248/40870368-2268-11e6-9ae5-e22ef4705bec.png
   :alt: Example for benchmarking
+
+|
+
+**Backtrace**
+
+.. code-block:: php
+
+	\Krexx::backtrace();
+
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/15535140/58bb09e4-226c-11e6-9ecf-fdd09c1fde50.png
+  :alt: Example for an analysed backtrace
