@@ -7,7 +7,7 @@ kreXX will be called from within the PHP source code.
 
 	krexx($myObject);
 	// or as an alias:
-	\kreXX::open($myObject)
+	\Krexx::open($myObject)
 
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/15508377/7cc49e1a-21cf-11e6-8a9d-e64f3ec84604.png
   :alt: Analysis of an extbase query result
@@ -18,7 +18,11 @@ kreXX will be called from within the PHP source code.
 
 .. code-block:: php
 
-	// start the benchmark test and define a "moment" during the test
-	\kreXX::timerMoment('meaningful string, like started db query 123');
-	// display the result
-	\kreXX::timerEnd();
+	\Krexx::timerMoment('Find all rows');
+        $notixxes = $this->notixxRepository->findAll();
+        \Krexx::timerMoment('Assign rows to the view');
+        $this->view->assign('notixxes', $notixxes);
+        \Krexx::timerEnd();
+
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/15534248/40870368-2268-11e6-9ae5-e22ef4705bec.png
+  :alt: Example for benchmarking
