@@ -1,0 +1,44 @@
+kreXX should work very well straight out of the box. For additional customization, the following FAQ should help:
+
+**I've changed the configuration in the footer, and now kreXX won't render anymore.**
+
+These values are stored in a cookie. Deleting it will reset it.
+
+|
+
+**Do I really need to configure kreXX?**
+
+No. kreXX comes with factory settings. Some of these settings can be changed on the frontend on the fly. Others can only be changed in the kreXX.ini file.
+
+|
+
+**Where can I find this ini file**
+
+kreXX tells you the path where it is looking for it in it's output. Just copy the Krexx.ini.example there, rename it to Krexx.ini and make the adjustments you like.
+
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/15572058/b54c9e5c-233e-11e6-8d5e-a4e7b2f6e13d.png
+
+|
+
+**Why should I switch the output to a file?**
+
+When working in an m2m environment, there is no frontend for the output and there are no cookies available. Writing it to a file is the only option.
+Also, you might want to send these output files via mail to other developers. And being able to save benchmarks (before and after your optimization) to a file is a nice option, too.
+And of course, there may always be the dreaded Header already sent fatal error. A file output should prevent this particular error.
+
+|
+
+**What's the deal with the local open function?**
+
+When working with several people on a project, you might want to hide the kreXX output from some people (designers, your customers, ceo's, ...). kreXX will not only be hidden, it will be disabled for them.
+
+|
+
+**Isn't calling methods from objects a bad thing?**
+
+It might be, that is why you can disable it. When facing problems, you might want to disable the Traversable-Analysis and the Debug-Method-Analysis.
+So, why might this be a bad thing? Because it may change the object (or may not work at all, after all you are currently debugging the system).
+
+Example:
+  You have a traversable collection with some query results. But the sql query itself will only be called when you actually try to get the results. When analysing the traversable part of the collection, kreXX will cause the query to be executed.
+  When later on the system tries to change the query (for example because it wants to use a pager), this might not be possible anymore.
