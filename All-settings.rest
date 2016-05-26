@@ -64,8 +64,8 @@
 | analyseConstants               | kreXX will analyse all private properties of a class.                                                                                  | - true                    |
 |                                |                                                                                                                                        | - false                   |
 +--------------------------------+----------------------------------------------------------------------------------------------------------------------------------------+---------------------------+
-| debugMethods                   | | Which additional methods shall be called from the object?                                                                            | debug,toArray,__toString, |
-|                                | | Comma separated list of methods. These methods are called without parameters. They also might do stuff which might be unwanted.      | toString                  |
+| debugMethods                   | | Which additional methods shall be called from the object?                                                                            | debug ,toArray,           |
+|                                | | Comma separated list of methods. These methods are called without parameters. They also might do stuff which might be unwanted.      | __toString, toString      |
 +--------------------------------+----------------------------------------------------------------------------------------------------------------------------------------+---------------------------+
 | level                          | | How deep shall we analyse objects?                                                                                                   | 5                         |
 |                                | | When kreXX reaches a certain level, it simply stops there and won’t go any further.                                                  |                           |
