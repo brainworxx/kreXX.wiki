@@ -1,0 +1,36 @@
+Being able to edit all settings on the fly inside the debug output might not be such a good idea. Like with the configuration, we have provided kreXX with factory settings, disabling the more "dangerous" options.
+
+With factory settings active, you can not edit the following settings:
+
+- deep --> debugMethods
+- output --> destination
+
+The following settings are not even displayed:
+
+- logging --> maxfiles
+- logging --> folder
+
+kreXX will not accept any cookie settings for these options.
+
+This can also be changed, of cause. For every control, you can set 3 different settings:
+
++---------+-------------------------------------------------------------------------------------------------------------------------------+
+| Value   | meaning                                                                                                                       |
++=========+===============================================================================================================================+
+| full    | You can fully edit this value in the frontend                                                                                 |
++---------+-------------------------------------------------------------------------------------------------------------------------------+
+| display | kreXX will only display its current value. If there are any leftover settings in the settings-cookie, they will be ignored.   |
++---------+-------------------------------------------------------------------------------------------------------------------------------+
+| none    | kreXX will not display this control or it's value. Leftover settings will be ignored.                                         |
++---------+-------------------------------------------------------------------------------------------------------------------------------+
+
+To change these settings, you must edit the :literal:`Krexx.ini` configuration file.
+
+Examples:
+
+.. code-block:: ini
+
+  [feEditing]
+  maxRuntime = "full"
+  folder = "none"
+  debugMethods = "display"
