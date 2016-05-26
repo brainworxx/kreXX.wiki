@@ -51,3 +51,16 @@ The fatal error handler works only in PHP 5, because fatal errors got removed in
 
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/15540424/945b385a-2287-11e6-835d-0148456e0a67.png
    :alt: Fatal error handler with backtrace
+
+|
+
+**Scope analysis**
+
+Often enough a kreXX call will look like this:
+
+
+.. code-block:: php
+
+	kreXX($this);
+
+Analysing "$this" means, that all protected and private values and methods are reachable from this point inside the code. When kreXX notices this, it will analyse all reachable variables and methods of this class.
