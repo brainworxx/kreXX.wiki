@@ -21,4 +21,4 @@ If you want to debug Ajax or CLI requests, it is a good idea to use the followin
 
 **Logging**
 
-Unless configures otherwise, all log files will be stored inside the folder :literal:`krexx/log`. kreXX will generate one output file for every request.
+Unless configured otherwise, all log files will be stored inside the folder :literal:`krexx/log`. kreXX will generate one output file for every request.
