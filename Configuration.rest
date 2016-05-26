@@ -14,7 +14,7 @@ You do not have to configure kreXX. It works very well out of the box. There are
 |
 
 | **Local cookie settings**
-| Local cookie settings can be changed in the kreXX output window. Not all settings can be edited in the frontend, but `that can be changed as well <Configure-frontend-editing>`_ .
+| Local cookie settings can be changed in the kreXX output window. Not all settings can be edited in the frontend, but `that can be changed as well <Configure-frontend-editing>`_.
 | Please note that local cookie settings affect only your current browser.
 
 |
