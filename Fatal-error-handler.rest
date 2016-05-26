@@ -12,7 +12,7 @@ When you look at the amount of data available from the TYPO3 error handler for e
 kreXX will offer you the following information:
 
 - Snippet of the sourcecode, where the error has happened
-- Complete Backtrace of what happened before the error occurred
+- Complete backtrace of what happened before the error occurred
 - Snippets of sourcecode is added to each step of the backtrace
 - Each object in the backtrace is fully analysed with all its data
 - . . .
