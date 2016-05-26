@@ -7,7 +7,7 @@ Fatal errors got removed in PHP7 and became catchable. Most frameworks are very 
 -------------
 
 Normally, when a fatal error happens, php will tell you the name of the error, the filename and the line number.
-When you look at the amount of data available from the typo3 error handler for example, you will clearly see that this is a little bit, ummm discreet.
+When you look at the amount of data available from the TYPO3 error handler for example, you will clearly see that this is a little bit, ummm discreet.
 
 kreXX will offer you the following information:
 
