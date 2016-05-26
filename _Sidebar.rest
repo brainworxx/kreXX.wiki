@@ -4,7 +4,7 @@
 * `Little helpers <Little-helpers>`_
 * `Configuration <Configuration>`_
 
-  - `Configuration levels <Configuration-levels>`
+  - `Configuration levels <Configuration-levels>`_
   - `All settings <All-settings>`_
   - Configure frontend editing
   - `Ajax, CLI and logging <Ajax,-CLI-and-logging>`_
