@@ -1,0 +1,15 @@
+There are 3 levels of configuration:
+
+| **Factory settings**
+| The factory settings are hardcoded default settings, in case there is no configuration available.
+|
+| **Configuration file settings**
+| The configuration file settings can be edited in the kreXX ini file. The file settings overwrite the factory settings.
+|
+| **Local cookie settings**
+| Local cookie settings can be changed in the kreXX output window. The cookie settings overwrite the file settings.
+|
+| Exception to this hierarchy rule:
+| Once you disable kreXX on file or local level, it stays disabled.
+| Bur remember: Local settings only apply to your current browser.
+|
