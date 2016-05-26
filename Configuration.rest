@@ -1,8 +1,7 @@
 You do not have to configure kreXX. It works very well out of the box. There are two ways to configure kreXX:
 
-0) (Factory settings)
-1) Configuration file settings
-2) Local cookie settings
+1) Edit configuration file settings
+2) Edit local cookie settings
 
 | **Factory settings**
 | The factory settings are hardcoded default settings, in case there is no configuration available.
