@@ -13,3 +13,4 @@ There are 3 levels of configuration:
 | Once you disable kreXX on file or local level, it stays disabled.
 | Bur remember: Local settings only apply to your current browser.
 |
+Not all settings can be edited in the kreXX output window. What can be edited, and how to change this is documented `here <Configure-frontend-editing>`_. 
