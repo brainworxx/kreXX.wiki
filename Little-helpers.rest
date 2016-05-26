@@ -1,8 +1,8 @@
-kreXX can produce a lot of output. And when you are on the 5'th level of the 7'th object, things will get confusing and hard to read. To minimize confusion, the kreXX output offers two little helpers:
+kreXX can produce a lot of output. And when you are on the 5'th level of the 7'th object, things will get confusing and hard to read. To minimize confusion, the kreXX output offers three little helpers:
 
 |
 
-**Hide-Everything-Else**
+**1. Hide-Everything-Else**
 
 Modern frameworks tend to have complicated objects. Analysing them with krexx will then produce a lot of output. And the values you are looking for might be buried in there somewhere.
 
@@ -22,16 +22,31 @@ Incomprehensible output with a lot of data. A simple click on the arrow symbol h
 
 |
 
-**Automatic code generation**
-
+**2. Automatic code generation**
 
 Displaying only the values you want to know about is one thing. Reaching them via php code is something else entirely. We have included an automatic code generation, which generates php-code to reach these values.
 
 There is a limitation, though. Most values you will come across are protected, and there is most likely a reason for this. kreXX will not generate code to make them public. A click on the PHP symbol will generate this code.
-|
-|
+
 
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/15540657/e1fea6b8-2288-11e6-8825-322e1d803852.png
 	:alt: Code automatically generated via kreXX
 
 	Code automatically generated
+
+|
+
+**3. Search function**
+
+Imagine the following scenario: You are searching for a specific value, function or property somewhere deep inside a specific debug output "window". 
+
+kreXX offers you here a search form, doing the following:
+
+- Marking all appearances
+- Open the collapsed nodes to the output
+- Scrolls down to each finding
+
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/15569797/14be2e7a-2333-11e6-9b7e-8a51b30b20d1.png
+	:alt: Searching in kreXX
+
+	Found it!
