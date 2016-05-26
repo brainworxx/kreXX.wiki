@@ -10,4 +10,4 @@
   - `Ajax, CLI and logging <Ajax,-CLI-and-logging>`_
   - `Setting up a local opening function <Setting-up-a-local-opening-function>`_
 
-* Fatal error handler
+* `Fatal error handler <Fatal-error-handler>`_
