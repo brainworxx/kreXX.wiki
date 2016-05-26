@@ -6,7 +6,7 @@
 
   - `Configuration levels <Configuration-levels>`_
   - `All settings <All-settings>`_
-  - Configure frontend editing
+  - `Configure frontend editing <Configure-frontend-editing>`_
   - `Ajax, CLI and logging <Ajax,-CLI-and-logging>`_
   - `Setting up a local opening function <Setting-up-a-local-opening-function>`_
 
