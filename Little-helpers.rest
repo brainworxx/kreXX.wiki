@@ -24,7 +24,7 @@ Incomprehensible output with a lot of data. A simple click on the arrow symbol h
 
 **2. Automatic code generation**
 
-Displaying only the values you want to know about is one thing. Reaching them via php code is something else entirely. We have included an automatic code generation, which generates php-code to reach these values.
+Displaying only the values you want to know about is one thing. Reaching them via php-code is something else entirely. We have included an automatic code generation, which generates the code to reach these values.
 
 There is a limitation, though. Most values you will come across are protected, and there is most likely a reason for this. kreXX will not generate code to make them public. A click on the PHP symbol will generate this code.
 
@@ -40,7 +40,7 @@ There is a limitation, though. Most values you will come across are protected, a
 
 Imagine the following scenario: You are searching for a specific value, function or property somewhere deep inside a specific debug output "window". 
 
-kreXX offers you here a search form, doing the following:
+kreXX offers you here a case insensitive search form, doing the following:
 
 - Marking all appearances
 - Open the collapsed nodes to the output
