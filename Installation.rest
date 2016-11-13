@@ -22,3 +22,9 @@ You can use composer to install kreXX:
 | We provide a TYPO3 extension with several backend menus:
 | https://typo3.org/extensions/repository/view/includekrexx
 | https://github.com/brainworxx/kreXX-TYPO3-Extension
+
+**Magento 1 extension**
+
+| We also provide a Magento 1.x extension:
+| https://www.magentocommerce.com/magento-connect/krexx-debugger.html
+| https://github.com/brainworxx/kreXX-Magento-1-Extension
