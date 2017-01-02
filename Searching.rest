@@ -8,7 +8,7 @@ kreXX offers a somewhat advanced search function:
 - Scrolls down to each finding
 - Each output "window" can be searched individually.
 
-.. figure:: https://cloud.githubusercontent.com/assets/11192910/15569797/14be2e7a-2333-11e6-9b7e-8a51b30b20d1.png
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/21591939/37bdb718-d109-11e6-92d4-913fc697ee0b.png
 	:alt: Searching in kreXX
 
 **Search options**
