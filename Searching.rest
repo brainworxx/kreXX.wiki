@@ -11,7 +11,8 @@ kreXX offers a somewhat advanced search function:
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/21591939/37bdb718-d109-11e6-92d4-913fc697ee0b.png
 	:alt: Searching in kreXX
 
-**Search options**
+Search options
+--------------
 
 There are 4 options to make searching easier:
 
