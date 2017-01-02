@@ -22,5 +22,5 @@ There are 4 options to make searching easier:
 - Search for a whole value
 
 
-.. figure:: https://cloud.githubusercontent.com/assets/11192910/15569797/14be2e7a-2333-11e6-9b7e-8a51b30b20d1.png
+.. figure:: https://cloud.githubusercontent.com/assets/11192910/21591902/a981bb5c-d108-11e6-9b13-d1989adccbed.png
 	:alt: What is what in the options
