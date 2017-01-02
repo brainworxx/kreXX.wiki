@@ -2,6 +2,7 @@
 * `Installation <Installation>`_
 * `Usage inside the PHP code <Usage-inside-the-PHP-code>`_
 * `Little helpers <Little-helpers>`_
+* `Searching <Searching>`_
 * `Configuration <Configuration>`_
 
   - `Configuration levels <Configuration-levels>`_
