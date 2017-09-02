@@ -110,3 +110,6 @@
 |                                | | :literal:`\krexx::unregisterFatal();`                                                                                                |                           |
 |                                | | to prevent a slowdown.                                                                                                               |                           |
 +--------------------------------+----------------------------------------------------------------------------------------------------------------------------------------+---------------------------+
+| Maximum steps in the backtrace | A backtrace tends to produce a lot of output, and browsers tend to have problems with more than 100MB output in HTML text. Normally it | 10                        |
+|                                | is not unneccessary to go back more than 10 steps, but if you need to, you can increase this number here.                              |                           |
++--------------------------------+----------------------------------------------------------------------------------------------------------------------------------------+---------------------------+
