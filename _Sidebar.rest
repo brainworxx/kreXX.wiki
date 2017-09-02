@@ -1,4 +1,5 @@
 * `Home <Home>`_
+* `Changelog <Changelog>`_
 * `Installation <Installation>`_
 * `Usage inside the PHP code <Usage-inside-the-PHP-code>`_
 * `Little helpers <Little-helpers>`_
