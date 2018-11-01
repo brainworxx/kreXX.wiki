@@ -1,3 +1,69 @@
+3.0.0
+    - [Feature] Added 'is' and 'has' to the getter analysis.
+    - [Feature] Added plugin support, to replace the half-asses overwrites.
+    - [Feature] Added a event dispatcher.
+    - [Feature] Added deeper search for the source code getter analysis for better results.
+    - [Feature] Added a forced logger, which van be reached by \Krexx:log();
+    - [Feature] Added a jumpTo element after uncollapsing the breadcrumbs for better usability.
+    - [Feature] Added support for "\0" chars.
+    - [Feature] Added the count info to the traversable analysis.
+    - [Feature] Added meta data analysis to the stream resource.
+    - [Feature] The file logger writes the logfile right after the analysis is complete.
+    - [Change] Removed the constants analysis configuration.
+    - [Change] Moved the bootstrapping to it's own file.
+    - [Change] Removed the annoying spaces from the generated DOM, for better copy-paste.
+    - [Change] Resorted the settings.
+    - [Change] Prettified the output of the Hans skin.
+    - [Change] Mime type analysis threshold is now 20 chars for strings.
+    - [Internals] Some internal renaming.
+    - [Bugfix] The position of the search field of the hans skin is now calculated correct when the viewport is not on top.
+    - [Bugfix] The scroll container detection of the hans skin works now.
+    - [Bugfix] Added help text for the arrayCountLimit.
+    - [Bugfix] "Resolving" of unresolvable inherited comment parts work now as expected.
+    - [Bugfix] Prevent the registering of multiple fatal error handlers.
+    - [Bugfix] Minimise interference with strange CSS styles.
+    - [Bugfix] Do not render an unresolvable method analysis recursion when there are no methods to analyse in that specific class.
+    - [Bugfix] The file service can now read the bottom of file more reliably.
+    - [Bugfix] Prevent code generation for explicitly forbidden paths, when the recursion resolving is copying the original analysis into the forbidden path (try to say this fast and 4 times in a row).
+    - [Bugfix] Removing of message keys should work again.
+    - [Bugfix] Duplicate messages will not be displayed anymore.
+    - [Bugfix] Fixed a possible fatal, when trying to analyse dynamically declared properties, which have a name collusion with private properties somewhere deeper in the class inheritance.
+    - [Bugfix] Detect unset properties in classes.
+    - [Bugfix] Added closing style tags to both skins
+    - [Bugfix] Catch throwable in PHP 7.
+    - [Bugfix] Removed the anoying speces from the hans template, so people can copy stuff better from the output.
+    - [Bugfix] Added 'Krexx' with a capital 'K' to the caller finder pattern.
+    - [Bugfix] Prevent a possible fatal when analysing methods or closures, and the typehinted class for this parameter does not exist.
+    - [Bugfix] timer::moment() now disrespects the ajax or shell detection, and works better with the forced logging.
+    - [Bugfix] Prevent other js libraries from messing with the search form.
+    - [Bugfix] Prevent a fatal when trying to read the file time from a not existing file.
+    - [Bugfix] Prevent unnecessary width "jumping" in the Smokey Grey skin.
+    - [Bugfix] Resource recognition works more accurate.
+    - [Bugfix] Fixed a fatal, when the fileinfo extension is not installed.
+    - [Bugfix] Fixed a fatal, when the mb-string extension is not installed.
+    - [Bugfix] The search of the Hans skin scrolls now more reliably.
+
+2.4.0
+    - [Feature] Added the method analysis to the recursion detection, to prevent analysing the same methods over and over again.
+    - [Feature] Added Javascript optimisation for very large output.
+    - [Feature] Added mimetype analysis for strings.
+    - [Feature] Added prosessing class for "other" variable types.
+    - [Feature] Added info button to the hans skin, to replace the somewhat intrusive hover info.
+    - [Change] Moved the overwrites from the GLOBALS to a static class
+    - [Change] Prettified the display of sourcecode in the backtrace in the smoky grey skin.
+    - [Change] Removed the option for the atomatic registration of the fatal error handler.
+    - [Change] Simplified array analysis is now configurable.
+    - [Change] Renamed the 'Backtrace' config group to 'pruneOutput
+    - [Internals] Lots of micro optimizations.
+    - [Bugfix] Minimise CSS interference from the hosting cms with marked text.
+    - [Bugfix] Disabling via sourcecode works again.
+    - [Bugfix] Removed the special backtrace configuration, which resulted in a output overkill, crashing the backtrace.
+    - [Bugfix] Removed the comma in the method parameter analysis.
+    - [Bugfix] Fixed in issue, where the correct nesting level was not set correctly, resulting in output overkill.
+    - [Bugfix] Fixed codewrapper2 for the code generation in the Hans skin.
+    - [Bugfix] Source generation for closures now work as expected.
+    - [Bugfix] Better cleanup for still open HTML tags.
+
 2.3.1
     - [Bugfix] Fixed shell detection.
     - [Bugfix] Fixed shell message feedback
