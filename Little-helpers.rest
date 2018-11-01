@@ -2,7 +2,7 @@ kreXX can produce a lot of output. And when you are on the 5'th level of the 7't
 
 |
 
-**1. Hide-Everything-Else**
+**1. Code breadcrumbs**
 
 Modern frameworks tend to have complicated objects. Analysing them with kreXX will then produce a lot of output. And the values you are looking for might be buried in there somewhere.
 
