@@ -25,3 +25,8 @@ There are 4 options to make searching easier:
 
 .. figure:: https://cloud.githubusercontent.com/assets/11192910/21591902/a981bb5c-d108-11e6-9b13-d1989adccbed.png
 	:alt: What is what in the options
+
+|
+When searching for the value :literal:`example`, the search goes through all the fields and finds all occurrences of the term. You will also find :literal:`example values`, because the search term is in there.
+
+When you use the option :literal:`Search for a whole value`, you will only find the fields where the value :literal:`example` is in there, and nothing else.
