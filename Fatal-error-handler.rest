@@ -29,9 +29,7 @@ kreXX will offer you the following information:
 When a fatal error occurs, the only way to actually do something is the shutdown function. The main problem here is, that the backtrace will not contain anything useful, you can not rely on php to provide these values.
 Since php won't do this, kreXX will have to keep track of the backtrace. But by doing this, it will slow down your system to the extreme. This is why you will have to activate the handler.
 
-There are to ways of doing this:
-
-**1. Activation in the php code**
+**Activation in the php code**
 
 | This is the most efficient way to activate the handler, because is it only active where it is needed. The slowdown will be minimal.
 
@@ -41,24 +39,3 @@ There are to ways of doing this:
   \kreXX::registerFatal();
   // unregister the fatal error handler
   \kreXX::unregisterFatal();
-
-
-**2. Activation in the settings**
-
-When it is activated in the settings (cookie or file settings), the handler will be registered by kreXX as soon as krexx is included into your project.
-
-This will slow down your system very efficiently, so use this only when you absolutely have to.
-
-
-.. figure:: https://cloud.githubusercontent.com/assets/11192910/15568451/4d6590a8-232c-11e6-8e84-2432d736bf73.png
-	:alt: kreXX fatal error handler
-
-	Activate the fatal error handler via your local cookie settings.
-
-
-To activate it via file settings, just add the following lines to the :literal:`Krexx.ini`
-
-.. code-block:: ini
-
-  [errorHandling]
-  registerAutomatically = "true"
